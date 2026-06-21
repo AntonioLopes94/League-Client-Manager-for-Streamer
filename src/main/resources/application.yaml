@@ -1,3 +1,8 @@
 spring:
   application:
     name: League-Client-Manager-for-Streamer
+
+app:
+  client-path: C:\Riot Games\League of Legends
+  league-of-legends-base-url: 127.0.0.1
+  streamer-bot-base-url: http://192.168.178.74:7475
