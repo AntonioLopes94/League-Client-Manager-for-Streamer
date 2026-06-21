@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: League-Client-Manager-for-Streamer
